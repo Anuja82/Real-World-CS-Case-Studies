@@ -1,0 +1,7 @@
+2026-12-21 19:50:27,421 - INFO -Application started
+2026-12-21 19:50:27,421 - DEBUG -Checking user login
+2026-12-21 19:50:27,421 - INFO -User login successful
+2026-12-21 19:50:45,764 - INFO -Application started
+2026-12-21 19:50:45,764 - DEBUG -Checking user login
+2026-12-21 19:50:45,764 - INFO -User login successful
+2026-12-21 19:50:45,764 - CRITICAL -Application monitoring completed
